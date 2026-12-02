@@ -1,0 +1,10 @@
+day 1:
+name:keerthana.s
+tasks:
+1. Git Installation
+2. Git Configuration
+3. Local Repository Creation
+4. Basic Git Commands
+5. GitHub Repository Creation
+6. Connecting Local and Remote Repositories
+7. Committing and Pushing Changes
